@@ -9,6 +9,8 @@
 
 B2B SaaS subscription analytics cockpit built on **DuckDB `GENERATE_SERIES` + `LAG()`** to classify monthly MRR movements (`New`, `Expansion`, `Contraction`, `Churn`, `Reactivation`, `Retained`) with **zero waterfall discrepancy (`0.0`)**, exporting unified `data/mart_saas_mrr_monthly.csv` for **Tableau Public (`FIXED` LODs)** alongside a live **Streamlit NRR Cockpit (`app.py`)**.
 
+
+**Live Streamlit App:** [https://pritampalit-official-saas-nrr-cohort-cockpit-app-ja1m0d.streamlit.app/](https://pritampalit-official-saas-nrr-cohort-cockpit-app-ja1m0d.streamlit.app/)
 </div>
 
 ---
